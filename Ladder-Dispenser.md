@@ -4,4 +4,6 @@ Will only output Sturdy Ladders at the top, and Rope & Vine Ladders at the botto
 
 The single slot in the GUI can be used to cloak the dispenser, using the texture from whatever block is placed in the slot.
 
-![Vine Ladder inside recipe can be replaced with Rope Ladder.](http://www.minecraft-france.fr/wp-content/uploads/2014/11/Dispenser.png)
+![](http://www.minecraft-france.fr/wp-content/uploads/2014/11/Dispenser.png)
+
+Vine Ladder inside recipe can be replaced with Rope Ladder.
