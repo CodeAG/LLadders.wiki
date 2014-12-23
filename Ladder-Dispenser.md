@@ -1,6 +1,6 @@
 When a redstone signal is applied to it, the dispenser will dispense ladders. When the redstone signal is removed, it will retract the ladders into the dispenser once again.
 
-Will only output Sturdy Ladders at the top, and Rope & Vine Ladders at the bottom.
+Default behaviour will output Sturdy Ladders at the top, and Rope & Vine Ladders at the bottom. Since 0.5.0 you can toggle between output sides: Top & Bottom / Left / Right.
 
 The single slot in the GUI can be used to cloak the dispenser, using the texture from whatever block is placed in the slot.
 
