@@ -2,4 +2,4 @@ When a redstone signal is applied to it, the machine will place blocks in front 
 
 The slot to the right in the GUI can be used to cloak the machine, using the texture from whatever block is placed in the slot.
 
-![](http://i.imgur.com/dfj4tzi.png)
+![Iron x7, Dispenser x1, Redstone x1](http://i.imgur.com/dfj4tzi.png)
